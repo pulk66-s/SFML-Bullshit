@@ -13,8 +13,8 @@
 ** Constructor / Destructor
 */
 
-NAMESPACE::Text(void)
-: txt("Hello World") {
+NAMESPACE::Text(const std::string &txt)
+: txt(txt) {
     this->x = 0;
     this->y = 0;
     this->color = sf::Color::White;
@@ -23,7 +23,6 @@ NAMESPACE::Text(void)
 }
 
 NAMESPACE::~Text(void) {
-    delete this->text;
     delete this->font;
 }
 
@@ -33,5 +32,5 @@ NAMESPACE::~Text(void) {
 
 void NAMESPACE::draw(DDI::SFML::IWindow *win) const {
     sf::Text text(this->txt, *this->font);
-    win->get()->draw(*this->text);
+    win->get()->draw(text);
 }

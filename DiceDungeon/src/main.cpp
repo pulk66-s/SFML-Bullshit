@@ -10,7 +10,7 @@
 int main(void) {
     DDI::SFML::IWindow *win = new DD::SFML::Window;
     DD::SFML::Shape::Rectangle r;
-    DD::SFML::Text t;
+    DD::SFML::Text t("Hello World");
 
     while (win->isOpen()) {
         win->clear();

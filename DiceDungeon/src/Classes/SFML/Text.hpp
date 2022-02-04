@@ -12,7 +12,6 @@
 
 class DD::SFML::Text {
     private:
-    sf::Text *text;
     sf::Font *font;
     sf::Color color;
     const std::string &txt;
@@ -20,7 +19,7 @@ class DD::SFML::Text {
     float y;
 
     public:
-    Text(void);
+    Text(const std::string &txt);
     ~Text(void);
     void draw(DDI::SFML::IWindow *win) const;
 };
