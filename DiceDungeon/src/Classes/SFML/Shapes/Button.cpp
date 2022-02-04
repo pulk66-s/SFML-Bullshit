@@ -14,7 +14,7 @@
 */
 
 NAMESPACE::Button(float x, float y, float w, float h, sf::Color color, const std::string &text)
-: DD::SFML::Shape::Rectangle(x, y, w, h, color), text(text) {
+: DD::SFML::Shape::Rectangle(x, y, w, h, color), text(text, x, y, sf::Color::Black) {
 
 }
 

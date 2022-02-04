@@ -32,5 +32,7 @@ NAMESPACE::~Text(void) {
 
 void NAMESPACE::draw(DDI::SFML::IWindow *win) const {
     sf::Text text(this->txt, *this->font);
+    text.setPosition(sf::Vector2f(this->x, this->y));
+    text.setFillColor(this->color);
     win->get()->draw(text);
 }

@@ -9,7 +9,7 @@
 #define __BUTTON_HPP__
 
 #include "Rectangle.hpp"
-#include "../CNamespace.hpp"
+#include "../../CNamespace.hpp"
 #include "../../../Interfaces/SFML/IWindow.hpp"
 #include "../Text.hpp"
 
