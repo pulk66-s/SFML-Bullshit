@@ -18,10 +18,12 @@ class DD::SFML::Shape::Rectangle : public DDI::SFML::IShape {
     sf::Color color;
     float x;
     float y;
+    float w;
+    float h;
 
     public:
     // Constructor / Destructor
-    Rectangle(void);
+    Rectangle(float x = 0, float y = 0, float w = 100, float h = 100, sf::Color color = sf::Color::White);
     ~Rectangle();
     // Utils
     void draw(DDI::SFML::IWindow *&win) const;

@@ -19,7 +19,7 @@ class DD::SFML::Text {
     float y;
 
     public:
-    Text(const std::string &txt);
+    Text(const std::string &txt, float x = 0, float y = 0, sf::Color color = sf::Color::White, const std::string font = "res/font/arial.ttf");
     ~Text(void);
     void draw(DDI::SFML::IWindow *win) const;
 };

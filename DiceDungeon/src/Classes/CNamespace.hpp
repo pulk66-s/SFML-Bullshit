@@ -13,6 +13,7 @@ namespace DD {
         class Window;
         namespace Shape {
             class Rectangle;
+            class Button;
         }
         class Text;
     }

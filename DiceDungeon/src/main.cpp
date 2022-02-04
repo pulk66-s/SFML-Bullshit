@@ -11,6 +11,7 @@ int main(void) {
     DDI::SFML::IWindow *win = new DD::SFML::Window;
     DD::SFML::Shape::Rectangle r;
     DD::SFML::Text t("Hello World");
+    DD::SFML::Shape::Button b(100, 100, 200, 100, sf::Color::Green, "PLAY");
 
     while (win->isOpen()) {
         win->clear();

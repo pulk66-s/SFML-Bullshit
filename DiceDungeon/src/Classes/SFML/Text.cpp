@@ -13,13 +13,13 @@
 ** Constructor / Destructor
 */
 
-NAMESPACE::Text(const std::string &txt)
+NAMESPACE::Text(const std::string &txt, float x, float y, sf::Color color, const std::string font)
 : txt(txt) {
-    this->x = 0;
-    this->y = 0;
-    this->color = sf::Color::White;
+    this->x = x;
+    this->y = y;
+    this->color = color;
     this->font = new sf::Font();
-    this->font->loadFromFile("res/font/arial.ttf");
+    this->font->loadFromFile(font);
 }
 
 NAMESPACE::~Text(void) {

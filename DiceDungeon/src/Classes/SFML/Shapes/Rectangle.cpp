@@ -13,11 +13,13 @@
 ** Constructor / Destructor
 */
 
-NAMESPACE::Rectangle(void) {
-    this->color = sf::Color::White;
-    this->x = 0;
-    this->y = 0;
-    this->rect = new sf::RectangleShape(sf::Vector2f(100, 100));
+NAMESPACE::Rectangle(float x, float y, float w, float h, sf::Color color) {
+    this->color = color;
+    this->x = x;
+    this->y = y;
+    this->w = w;
+    this->h = h;
+    this->rect = new sf::RectangleShape(sf::Vector2f(this->w, this->h));
     this->rect->setFillColor(this->color);
     this->rect->setPosition(sf::Vector2f(this->x, this->y));
 }
