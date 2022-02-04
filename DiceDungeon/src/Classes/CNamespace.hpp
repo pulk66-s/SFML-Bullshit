@@ -11,6 +11,10 @@
 namespace DD {
     namespace SFML {
         class Window;
+        namespace Shape {
+            class Rectangle;
+        }
+        class Text;
     }
 }
 

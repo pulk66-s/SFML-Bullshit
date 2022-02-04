@@ -27,7 +27,7 @@ NAMESPACE::~Window(void) {
 */
 
 void NAMESPACE::display(void) {
-
+    this->win->display();
 }
 
 bool NAMESPACE::isOpen(void) {
@@ -35,7 +35,7 @@ bool NAMESPACE::isOpen(void) {
 }
 
 void NAMESPACE::clear(void) {
-    this->win->clear();
+    this->win->clear(sf::Color::Black);
 }
 
 void NAMESPACE::update(void) {
@@ -44,4 +44,8 @@ void NAMESPACE::update(void) {
             this->opened = false;
         }
     }
+}
+
+sf::RenderWindow *NAMESPACE::get(void) const {
+    return (this->win);
 }

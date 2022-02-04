@@ -9,9 +9,13 @@
 
 int main(void) {
     DDI::SFML::IWindow *win = new DD::SFML::Window;
+    DD::SFML::Shape::Rectangle r;
+    DD::SFML::Text t;
 
     while (win->isOpen()) {
         win->clear();
+        r.draw(win);
+        t.draw(win);
         win->display();
         win->update();
     }

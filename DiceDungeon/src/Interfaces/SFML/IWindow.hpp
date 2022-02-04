@@ -9,6 +9,7 @@
 #define __IWINDOW_HPP__
 
 #include "../INamespace.hpp"
+#include "SFML/Graphics.hpp"
 
 class DDI::SFML::IWindow {
     public:
@@ -17,6 +18,7 @@ class DDI::SFML::IWindow {
     virtual bool isOpen(void) = 0;
     virtual void clear(void) = 0;
     virtual void update(void) = 0;
+    virtual sf::RenderWindow *get(void) const = 0;
 };
 
 #endif

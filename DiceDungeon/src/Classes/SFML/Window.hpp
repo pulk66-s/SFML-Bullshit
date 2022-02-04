@@ -27,6 +27,7 @@ class DD::SFML::Window : public DDI::SFML::IWindow {
     void display(void);
     void clear(void);
     void update(void);
+    sf::RenderWindow *get(void) const;
 };
 
 #endif

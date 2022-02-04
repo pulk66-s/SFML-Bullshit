@@ -11,6 +11,7 @@
 namespace DDI {
     namespace SFML {
         class IWindow;
+        class IShape;
     }
 }
 
