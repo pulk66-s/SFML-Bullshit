@@ -15,6 +15,7 @@ int main() {
     while (win->isOpen()) {
         win->update();
         win->clear();
+        menu.display();
         win->display();
     }
     return (0);

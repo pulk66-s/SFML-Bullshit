@@ -5,6 +5,9 @@ namespace Engine {
     namespace System {
         class Window;
     };
+    namespace Graphics {
+        class Text;
+    }
 };
 
 #endif

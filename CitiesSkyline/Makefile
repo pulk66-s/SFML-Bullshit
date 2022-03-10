@@ -2,7 +2,8 @@ CC			= g++
 SRC			= src/main.cpp \
 			src/Classes/Game/Menu/MainMenu.cpp \
 			src/Classes/Game/Menu/AMenu.cpp \
-			src/Classes/Engine/System/Window.cpp
+			src/Classes/Engine/System/Window.cpp \
+			src/Classes/Engine/Graphics/Text.cpp
 OBJ			= $(SRC:.cpp=.o)
 CPPFLAGS	= -W -Wall -Wextra -Werror -Isrc/Classes -Isrc/Interfaces
 LDFLAGS		= -lsfml-graphics -lsfml-window -lsfml-system

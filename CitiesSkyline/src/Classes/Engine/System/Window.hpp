@@ -22,6 +22,10 @@ class Engine::System::Window : public IWindow {
     void update();
     bool isOpen() const;
     void setBackgroundColor(sf::Color color);
+    template <typename T>
+    void draw(T obj) {
+        this->win->draw(obj);
+    };
 };
 
 #endif

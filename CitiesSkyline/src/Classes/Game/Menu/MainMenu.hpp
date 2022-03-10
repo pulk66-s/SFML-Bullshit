@@ -3,11 +3,16 @@
 
 #include "MenuNamespace.hpp"
 #include "Engine/System/Window.hpp"
+#include "Engine/Graphics/Text.hpp"
 #include "Game/Menu/AMenu.hpp"
 
 class Menus::MainMenu : public Menus::AMenu {
+    private:
+    Engine::Graphics::Text title;
+
     public:
     MainMenu(std::shared_ptr<Engine::System::Window> win);
+    void display();
 };
 
 #endif
