@@ -12,12 +12,15 @@ class Engine::Graphics::Text {
     sf::Text text;
     sf::Font font;
     float fontSize = 42;
+    float x, y;
     std::string fontName = "arial";
+    std::string txt;
     sf::Color color = sf::Color::Black;
 
     public:
     Text(std::shared_ptr<Engine::System::Window> win, std::string txt = "Default", float x = 0, float y = 0);
     void display();
+    bool click();
 };
 
 #endif

@@ -1,21 +1,23 @@
 #include "main.hpp"
 
-static std::shared_ptr<Engine::System::Window> createWin() {
-    return (std::make_shared<Engine::System::Window>(
+int main() {
+    std::shared_ptr<Engine::System::Window> win = std::make_shared<Engine::System::Window>(
         1200, 900,
         "Cities Skyline"
-    ));
-}
+    );
+    std::unique_ptr<IMenu> menu = std::make_unique<Menus::MainMenu>(win);
 
-int main() {
-    std::shared_ptr<Engine::System::Window> win = createWin();
-    Menus::MainMenu menu(win);
-
-    menu.init();
+    menu->init();
     while (win->isOpen()) {
         win->update();
         win->clear();
-        menu.display();
+        switch (menu->update()) {
+            case Menus::GOTO_GAME:
+                break;
+            default:
+                break;
+        }
+        menu->display();
         win->display();
     }
     return (0);

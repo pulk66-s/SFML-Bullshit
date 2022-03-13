@@ -10,8 +10,8 @@ void NAMESPACE::display() {
 
 }
 
-void NAMESPACE::update() {
-    
+Menus::MenuAction NAMESPACE::update() {
+    return (Menus::UNDEFINED);
 }
 
 void NAMESPACE::init() {

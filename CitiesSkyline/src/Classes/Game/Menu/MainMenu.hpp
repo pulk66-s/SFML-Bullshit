@@ -9,10 +9,12 @@
 class Menus::MainMenu : public Menus::AMenu {
     private:
     Engine::Graphics::Text title;
+    Engine::Graphics::Text play;
 
     public:
     MainMenu(std::shared_ptr<Engine::System::Window> win);
     void display();
+    Menus::MenuAction update();
 };
 
 #endif

@@ -14,7 +14,7 @@ class Menus::AMenu : public IMenu {
     public:
     AMenu(std::shared_ptr<Engine::System::Window> win);
     void display();
-    void update();
+    Menus::MenuAction update();
     void init();
 };
 

@@ -30,3 +30,11 @@ bool NAMESPACE::isOpen() const {
 void NAMESPACE::setBackgroundColor(sf::Color color) {
     this->bColor = color;
 }
+
+sf::Vector2i NAMESPACE::getMousePos() {
+    return (sf::Mouse::getPosition(*this->win));
+}
+
+bool NAMESPACE::click() {
+    return (sf::Mouse::isButtonPressed(sf::Mouse::Left));
+}

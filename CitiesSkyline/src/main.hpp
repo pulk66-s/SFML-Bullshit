@@ -3,7 +3,12 @@
 
 #include <iostream>
 #include <memory>
+#include <unordered_map>
 
+#include "MenuNamespace.hpp"
+#include "IMenu.hpp"
+
+#include "Game/Menu/AMenu.hpp"
 #include "Game/Menu/MainMenu.hpp"
 #include "Engine/System/Window.hpp"
 
