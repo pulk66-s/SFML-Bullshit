@@ -3,12 +3,13 @@
 #define NAMESPACE Menus::GameMenu
 
 NAMESPACE::GameMenu(std::shared_ptr<Engine::System::Window> win)
-: AMenu(win) {
-    this->win->setBackgroundColor(sf::Color::Red);
+: AMenu(win),
+optionButton(win, "assets/img/optionButton.png") {
+    this->win->setBackgroundColor(sf::Color::Green);
 }
 
 void NAMESPACE::display() {
-
+    this->optionButton.display();
 }
 
 Menus::MenuAction NAMESPACE::update() {

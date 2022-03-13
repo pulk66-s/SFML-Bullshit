@@ -6,9 +6,10 @@ SRC			= src/main.cpp \
 			src/Classes/Game/Menu/MenuFactory.cpp \
 			src/Classes/Game/Menu/AMenu.cpp \
 			src/Classes/Engine/System/Window.cpp \
-			src/Classes/Engine/Graphics/Text.cpp
+			src/Classes/Engine/Graphics/Text.cpp \
+			src/Classes/Engine/Graphics/Sprite.cpp
 OBJ			= $(SRC:.cpp=.o)
-CPPFLAGS	= -W -Wall -Wextra -Werror -Isrc/Classes -Isrc/Interfaces -g3
+CPPFLAGS	= -W -Wall -Wextra -Werror -Isrc/Classes -Isrc/Interfaces
 LDFLAGS		= -lsfml-graphics -lsfml-window -lsfml-system
 NAME		= cities
 
