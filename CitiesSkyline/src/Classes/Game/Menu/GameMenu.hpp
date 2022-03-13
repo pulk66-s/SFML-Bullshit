@@ -15,6 +15,7 @@ class Menus::GameMenu : public Menus::AMenu {
     public:
     GameMenu(std::shared_ptr<Engine::System::Window> win);
     void display();
+    void init();
     Menus::MenuAction update();
 };
 

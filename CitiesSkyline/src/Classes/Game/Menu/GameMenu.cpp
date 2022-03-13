@@ -5,6 +5,10 @@
 NAMESPACE::GameMenu(std::shared_ptr<Engine::System::Window> win)
 : AMenu(win),
 optionButton(win, "assets/img/optionButton.png") {
+
+}
+
+void NAMESPACE::init() {
     this->win->setBackgroundColor(sf::Color::Green);
 }
 
@@ -13,5 +17,8 @@ void NAMESPACE::display() {
 }
 
 Menus::MenuAction NAMESPACE::update() {
-    return (Menus::UNDEFINED);
+    if (this->optionButton.click()) {
+        return (Menus::GOTO_OPTION);
+    }
+    return (Menus::UNDEFINED_ACTION);
 }

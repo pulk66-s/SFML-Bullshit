@@ -36,5 +36,16 @@ sf::Vector2i NAMESPACE::getMousePos() {
 }
 
 bool NAMESPACE::click() {
-    return (sf::Mouse::isButtonPressed(sf::Mouse::Left));
+    if (this->event->type == sf::Event::MouseButtonReleased) {
+        if (this->event->mouseButton.button == sf::Mouse::Left && this->isClicked) {
+            this->isClicked = false;
+            return (true);
+        }
+    }
+    if (this->event->type == sf::Event::MouseButtonPressed) {
+        if (this->event->mouseButton.button == sf::Mouse::Left) {
+            this->isClicked = true;
+        }
+    }
+    return (false);
 }

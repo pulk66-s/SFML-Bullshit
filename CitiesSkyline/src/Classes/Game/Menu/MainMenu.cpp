@@ -18,5 +18,5 @@ Menus::MenuAction NAMESPACE::update() {
     if (this->play.click()) {
         return (Menus::GOTO_GAME);
     }
-    return (Menus::UNDEFINED);
+    return (Menus::UNDEFINED_ACTION);
 }

@@ -5,17 +5,21 @@ namespace Menus {
     enum MenuAction {
         GOTO_GAME,
         GOTO_MENU,
-        UNDEFINED
+        GOTO_OPTION,
+        UNDEFINED_ACTION
     };
     enum MenuName {
         MAIN_MENU,
-        GAME_MENU
+        GAME_MENU,
+        OPTION_MENU,
+        UNDEFINED_MENU
     };
     class MainMenu;
     class AMenu;
     class Switcher;
     class Factory;
     class GameMenu;
+    class OptionMenu;
 };
 
 #endif

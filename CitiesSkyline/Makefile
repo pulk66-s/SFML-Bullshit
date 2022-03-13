@@ -4,6 +4,7 @@ SRC			= src/main.cpp \
 			src/Classes/Game/Menu/GameMenu.cpp \
 			src/Classes/Game/Menu/Switcher.cpp \
 			src/Classes/Game/Menu/MenuFactory.cpp \
+			src/Classes/Game/Menu/OptionMenu.cpp \
 			src/Classes/Game/Menu/AMenu.cpp \
 			src/Classes/Engine/System/Window.cpp \
 			src/Classes/Engine/Graphics/Text.cpp \

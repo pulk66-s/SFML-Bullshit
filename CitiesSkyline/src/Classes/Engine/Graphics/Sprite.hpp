@@ -13,11 +13,12 @@ class Engine::Graphics::Sprite {
     sf::Texture texture;
     sf::Sprite sprite;
     std::shared_ptr<Engine::System::Window> win;
-    float x, y;
+    float x, y, w, h;
 
     public:
     Sprite(std::shared_ptr<Engine::System::Window> win, std::string path, float x = 0, float y = 0);
     void display();
+    bool click();
 };
 
 #endif

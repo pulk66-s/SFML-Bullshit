@@ -15,7 +15,7 @@ void NAMESPACE::display() {
 }
 
 Menus::MenuAction NAMESPACE::update() {
-    return (Menus::UNDEFINED);
+    return (Menus::UNDEFINED_ACTION);
 }
 
 void NAMESPACE::init() {

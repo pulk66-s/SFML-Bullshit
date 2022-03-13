@@ -14,6 +14,7 @@ class Engine::System::Window : public IWindow {
     std::unique_ptr<sf::Event> event;
     sf::Color bColor = sf::Color::Black;
     bool opened = true;
+    bool isClicked = false;
 
     public:
     Window(float w = 1200, float h = 900, std::string name = "Unknown");

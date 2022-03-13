@@ -15,10 +15,10 @@ class Engine::Graphics::Text {
     float x, y;
     std::string fontName = "arial";
     std::string txt;
-    sf::Color color = sf::Color::Black;
+    sf::Color color;
 
     public:
-    Text(std::shared_ptr<Engine::System::Window> win, std::string txt = "Default", float x = 0, float y = 0);
+    Text(std::shared_ptr<Engine::System::Window> win, std::string txt = "Default", float x = 0, float y = 0, sf::Color color = sf::Color::Black);
     void display();
     bool click();
 };

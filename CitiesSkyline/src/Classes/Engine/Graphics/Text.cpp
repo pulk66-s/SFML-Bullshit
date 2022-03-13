@@ -2,11 +2,12 @@
 
 #define NAMESPACE Engine::Graphics::Text
 
-NAMESPACE::Text(std::shared_ptr<Engine::System::Window> win, std::string txt, float x, float y) {
+NAMESPACE::Text(std::shared_ptr<Engine::System::Window> win, std::string txt, float x, float y, sf::Color color) {
     this->win = win;
     this->font.loadFromFile("assets/font/" + this->fontName + ".ttf");
     this->text = sf::Text(txt, this->font, this->fontSize);
     this->text.setPosition(sf::Vector2f(x, y));
+    this->color = color;
     this->text.setFillColor(this->color);
     this->x = x;
     this->y = y;

@@ -6,7 +6,8 @@ NAMESPACE::Factory(std::shared_ptr<Engine::System::Window> win) {
     this->win = win;
     this->menus = {
         {Menus::MAIN_MENU, CREATE_LAMBDA(Menus::MainMenu)},
-        {Menus::GAME_MENU, CREATE_LAMBDA(Menus::GameMenu)}
+        {Menus::GAME_MENU, CREATE_LAMBDA(Menus::GameMenu)},
+        {Menus::OPTION_MENU, CREATE_LAMBDA(Menus::OptionMenu)}
     };
 }
 

@@ -5,6 +5,7 @@
 #include "IMenu.hpp"
 #include "Game/Menu/MainMenu.hpp"
 #include "Game/Menu/GameMenu.hpp"
+#include "Game/Menu/OptionMenu.hpp"
 #include "Engine/System/Window.hpp"
 
 #include <memory>

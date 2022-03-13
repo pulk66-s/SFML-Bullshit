@@ -17,15 +17,21 @@ void NAMESPACE::update() {
     switch (action) {
         case GOTO_GAME:
             this->name = GAME_MENU;
-            this->menu = this->menuFactory->create(Menus::GAME_MENU);
             break;
         case GOTO_MENU:
             this->name = MAIN_MENU;
-            this->menu = this->menuFactory->create(Menus::MAIN_MENU);
+            break;
+        case GOTO_OPTION:
+            this->name = OPTION_MENU;
             break;
         default:
+            this->name = MAIN_MENU;
             break;
     };
+    if (action != Menus::UNDEFINED_ACTION) {
+        this->menu = this->menuFactory->create(this->name);
+        this->menu->init();
+    }
 }
 
 void NAMESPACE::display() {
