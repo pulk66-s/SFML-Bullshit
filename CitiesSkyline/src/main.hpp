@@ -10,6 +10,7 @@
 
 #include "Game/Menu/AMenu.hpp"
 #include "Game/Menu/MainMenu.hpp"
+#include "Game/Menu/Switcher.hpp"
 #include "Engine/System/Window.hpp"
 
 #endif

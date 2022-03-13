@@ -5,19 +5,14 @@ int main() {
         1200, 900,
         "Cities Skyline"
     );
-    std::unique_ptr<IMenu> menu = std::make_unique<Menus::MainMenu>(win);
+    Menus::Switcher menuSwitcher(win);
 
-    menu->init();
+    menuSwitcher.init();
     while (win->isOpen()) {
         win->update();
         win->clear();
-        switch (menu->update()) {
-            case Menus::GOTO_GAME:
-                break;
-            default:
-                break;
-        }
-        menu->display();
+        menuSwitcher.update();
+        menuSwitcher.display();
         win->display();
     }
     return (0);

@@ -1,11 +1,14 @@
 CC			= g++
 SRC			= src/main.cpp \
 			src/Classes/Game/Menu/MainMenu.cpp \
+			src/Classes/Game/Menu/GameMenu.cpp \
+			src/Classes/Game/Menu/Switcher.cpp \
+			src/Classes/Game/Menu/MenuFactory.cpp \
 			src/Classes/Game/Menu/AMenu.cpp \
 			src/Classes/Engine/System/Window.cpp \
 			src/Classes/Engine/Graphics/Text.cpp
 OBJ			= $(SRC:.cpp=.o)
-CPPFLAGS	= -W -Wall -Wextra -Werror -Isrc/Classes -Isrc/Interfaces
+CPPFLAGS	= -W -Wall -Wextra -Werror -Isrc/Classes -Isrc/Interfaces -g3
 LDFLAGS		= -lsfml-graphics -lsfml-window -lsfml-system
 NAME		= cities
 

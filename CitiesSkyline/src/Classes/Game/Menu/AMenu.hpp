@@ -13,6 +13,7 @@ class Menus::AMenu : public IMenu {
 
     public:
     AMenu(std::shared_ptr<Engine::System::Window> win);
+    virtual ~AMenu() = 0;
     void display();
     Menus::MenuAction update();
     void init();
