@@ -5,6 +5,7 @@
 #include "ALayer.hpp"
 #include "Engine/Graphics/Sprite.hpp"
 #include "Engine/Graphics/Rectangle.hpp"
+#include "Market/RoadItem.hpp"
 
 #include <memory>
 #include "Engine/System/Window.hpp"
@@ -14,6 +15,7 @@ class Layers::Market : public Layers::ALayer {
     bool isActive = false;
     Engine::Graphics::Sprite marketButton;
     Engine::Graphics::Rectangle background;
+    Layers::LMarket::Road roadIcon;
 
     public:
     Market(std::shared_ptr<Engine::System::Window> win);

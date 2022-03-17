@@ -4,6 +4,10 @@
 namespace Layers {
     class ALayer;
     class Market;
+    namespace LMarket {
+        class AItem;
+        class Road;
+    };
 };
 
 #endif

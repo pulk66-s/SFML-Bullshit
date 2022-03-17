@@ -8,6 +8,8 @@ SRC			= src/main.cpp \
 			src/Classes/Game/Menu/AMenu.cpp \
 			src/Classes/Game/Layers/ALayer.cpp \
 			src/Classes/Game/Layers/MarketLayer.cpp \
+			src/Classes/Game/Layers/Market/AItem.cpp \
+			src/Classes/Game/Layers/Market/RoadItem.cpp \
 			src/Classes/Engine/System/Window.cpp \
 			src/Classes/Engine/Graphics/Text.cpp \
 			src/Classes/Engine/Graphics/Rectangle.cpp \

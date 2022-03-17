@@ -4,8 +4,9 @@
 
 NAMESPACE::Market(std::shared_ptr<Engine::System::Window> win)
 : ALayer(win),
-marketButton(win, "assets/img/marketIcon.png", 1040, 740),
-background(win, 0, 700, 1200, 900) {
+marketButton(win, "assets/img/icons/market_icon.png", 1040, 740),
+background(win, 0, 700, 1200, 900, sf::Color::White),
+roadIcon(win) {
 
 }
 
@@ -30,5 +31,6 @@ void NAMESPACE::display() {
         this->marketButton.display();
     } else {
         this->background.display();
+        this->roadIcon.display();
     }
 }
