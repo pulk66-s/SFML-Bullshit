@@ -6,8 +6,11 @@ SRC			= src/main.cpp \
 			src/Classes/Game/Menu/MenuFactory.cpp \
 			src/Classes/Game/Menu/OptionMenu.cpp \
 			src/Classes/Game/Menu/AMenu.cpp \
+			src/Classes/Game/Layers/ALayer.cpp \
+			src/Classes/Game/Layers/MarketLayer.cpp \
 			src/Classes/Engine/System/Window.cpp \
 			src/Classes/Engine/Graphics/Text.cpp \
+			src/Classes/Engine/Graphics/Rectangle.cpp \
 			src/Classes/Engine/Graphics/Sprite.cpp
 OBJ			= $(SRC:.cpp=.o)
 CPPFLAGS	= -W -Wall -Wextra -Werror -Isrc/Classes -Isrc/Interfaces

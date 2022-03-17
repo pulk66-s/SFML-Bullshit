@@ -5,6 +5,12 @@
 NAMESPACE::GameMenu(std::shared_ptr<Engine::System::Window> win)
 : AMenu(win),
 optionButton(win, "assets/img/optionButton.png") {
+    this->layers = {
+        {"market", CREATE_LAYER(Layers::Market, win)}
+    };
+}
+
+NAMESPACE::~GameMenu() {
 
 }
 
@@ -14,11 +20,19 @@ void NAMESPACE::init() {
 
 void NAMESPACE::display() {
     this->optionButton.display();
+    LAYERS::iterator it = this->layers.begin();
+    for (; it != this->layers.end(); ++it) {
+        it->second->display();
+    }
 }
 
 Menus::MenuAction NAMESPACE::update() {
     if (this->optionButton.click()) {
         return (Menus::GOTO_OPTION);
+    }
+    LAYERS::iterator it = this->layers.begin();
+    for (; it != this->layers.end(); ++it) {
+        it->second->update();
     }
     return (Menus::UNDEFINED_ACTION);
 }

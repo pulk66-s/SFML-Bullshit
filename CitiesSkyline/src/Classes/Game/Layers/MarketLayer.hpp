@@ -1,0 +1,25 @@
+#ifndef __MARKET_LAYER_HPP__
+#define __MARKET_LAYER_HPP__
+
+#include "LayersNamespace.hpp"
+#include "ALayer.hpp"
+#include "Engine/Graphics/Sprite.hpp"
+#include "Engine/Graphics/Rectangle.hpp"
+
+#include <memory>
+#include "Engine/System/Window.hpp"
+
+class Layers::Market : public Layers::ALayer {
+    private:
+    bool isActive = false;
+    Engine::Graphics::Sprite marketButton;
+    Engine::Graphics::Rectangle background;
+
+    public:
+    Market(std::shared_ptr<Engine::System::Window> win);
+    ~Market();
+    void display();
+    void update();
+};
+
+#endif

@@ -6,10 +6,6 @@ NAMESPACE::AMenu(std::shared_ptr<Engine::System::Window> win) {
     this->win = win;
 }
 
-NAMESPACE::~AMenu() {
-
-}
-
 void NAMESPACE::display() {
 
 }

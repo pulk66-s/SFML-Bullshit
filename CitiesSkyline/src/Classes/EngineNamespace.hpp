@@ -8,6 +8,7 @@ namespace Engine {
     namespace Graphics {
         class Text;
         class Sprite;
+        class Rectangle;
     }
 };
 
