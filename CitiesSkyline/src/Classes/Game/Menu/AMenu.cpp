@@ -2,8 +2,9 @@
 
 #define NAMESPACE Menus::AMenu
 
-NAMESPACE::AMenu(std::shared_ptr<Engine::System::Window> win) {
+NAMESPACE::AMenu(std::shared_ptr<Engine::System::Window> win, std::shared_ptr<System::User> user) {
     this->win = win;
+    this->user = user;
 }
 
 void NAMESPACE::display() {

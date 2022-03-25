@@ -2,8 +2,8 @@
 
 #define NAMESPACE Menus::GameMenu
 
-NAMESPACE::GameMenu(std::shared_ptr<Engine::System::Window> win)
-: AMenu(win),
+NAMESPACE::GameMenu(std::shared_ptr<Engine::System::Window> win, std::shared_ptr<System::User> user)
+: AMenu(win, user),
 optionButton(win, "assets/img/optionButton.png") {
     this->layers = {
         {"market", CREATE_LAYER(Layers::Market, win)}

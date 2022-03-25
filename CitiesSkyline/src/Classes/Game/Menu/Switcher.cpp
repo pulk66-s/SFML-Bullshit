@@ -2,9 +2,10 @@
 
 #define NAMESPACE Menus::Switcher
 
-NAMESPACE::Switcher(std::shared_ptr<Engine::System::Window> win) {
+NAMESPACE::Switcher(std::shared_ptr<Engine::System::Window> win, std::shared_ptr<System::User> user) {
     this->win = win;
-    this->menuFactory = std::make_unique<Menus::Factory>(win);
+    this->user = user;
+    this->menuFactory = std::make_unique<Menus::Factory>(win, user);
     this->menu = this->menuFactory->create(Menus::MAIN_MENU);
 }
 

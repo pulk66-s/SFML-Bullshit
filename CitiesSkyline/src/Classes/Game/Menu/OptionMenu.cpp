@@ -2,8 +2,8 @@
 
 #define NAMESPACE Menus::OptionMenu
 
-NAMESPACE::OptionMenu(std::shared_ptr<Engine::System::Window> win)
-: AMenu(win),
+NAMESPACE::OptionMenu(std::shared_ptr<Engine::System::Window> win, std::shared_ptr<System::User> user)
+: AMenu(win, user),
 backToMenu(win, "Quit", 500, 400, sf::Color::White) {
 
 }

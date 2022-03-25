@@ -2,8 +2,9 @@
 
 #define NAMESPACE Menus::Factory
 
-NAMESPACE::Factory(std::shared_ptr<Engine::System::Window> win) {
+NAMESPACE::Factory(std::shared_ptr<Engine::System::Window> win, std::shared_ptr<System::User> user) {
     this->win = win;
+    this->user = user;
     this->menus = {
         {Menus::MAIN_MENU, CREATE_LAMBDA(Menus::MainMenu)},
         {Menus::GAME_MENU, CREATE_LAMBDA(Menus::GameMenu)},
@@ -12,5 +13,5 @@ NAMESPACE::Factory(std::shared_ptr<Engine::System::Window> win) {
 }
 
 std::unique_ptr<IMenu> NAMESPACE::create(Menus::MenuName name) {
-    return (this->menus[name](this->win));
+    return (this->menus[name](this->win, this->user));
 }

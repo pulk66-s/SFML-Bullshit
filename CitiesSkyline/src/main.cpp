@@ -5,7 +5,8 @@ int main() {
         1200, 900,
         "Cities Skyline"
     );
-    Menus::Switcher menuSwitcher(win);
+    std::shared_ptr<System::User> user = std::make_shared<System::User>();
+    Menus::Switcher menuSwitcher(win, user);
 
     menuSwitcher.init();
     while (win->isOpen()) {

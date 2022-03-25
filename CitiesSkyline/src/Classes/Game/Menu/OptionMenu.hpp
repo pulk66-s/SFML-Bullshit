@@ -12,7 +12,7 @@ class Menus::OptionMenu : public Menus::AMenu {
     Engine::Graphics::Text backToMenu;
 
     public:
-    OptionMenu(std::shared_ptr<Engine::System::Window> win);
+    OptionMenu(std::shared_ptr<Engine::System::Window> win, std::shared_ptr<System::User> user);
     void display();
     Menus::MenuAction update();
 };

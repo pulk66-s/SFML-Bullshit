@@ -11,5 +11,6 @@
 #include "Game/Menu/MainMenu.hpp"
 #include "Game/Menu/Switcher.hpp"
 #include "Engine/System/Window.hpp"
+#include "Game/System/User.hpp"
 
 #endif
