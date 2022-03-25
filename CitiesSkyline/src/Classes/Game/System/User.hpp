@@ -5,7 +5,7 @@
 
 class System::User {
     private:
-    int money = 0;
+    int money = 100;
 
     public:
     void addMoney(int amt);

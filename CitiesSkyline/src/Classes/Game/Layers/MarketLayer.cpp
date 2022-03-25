@@ -2,8 +2,8 @@
 
 #define NAMESPACE Layers::Market
 
-NAMESPACE::Market(std::shared_ptr<Engine::System::Window> win)
-: ALayer(win),
+NAMESPACE::Market(std::shared_ptr<Engine::System::Window> win, std::shared_ptr<System::User> user)
+: ALayer(win, user),
 marketButton(win, "assets/img/icons/market_icon.png", 1040, 740),
 background(win, 0, 700, 1200, 900, sf::Color::White),
 roadIcon(win) {

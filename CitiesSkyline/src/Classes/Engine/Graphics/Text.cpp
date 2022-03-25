@@ -27,3 +27,7 @@ bool NAMESPACE::click() {
     }
     return (false);
 }
+
+void NAMESPACE::setText(std::string text) {
+    this->text.setString(text);
+}

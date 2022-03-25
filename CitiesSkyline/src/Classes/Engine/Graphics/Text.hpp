@@ -19,6 +19,7 @@ class Engine::Graphics::Text {
 
     public:
     Text(std::shared_ptr<Engine::System::Window> win, std::string txt = "Default", float x = 0, float y = 0, sf::Color color = sf::Color::Black);
+    void setText(std::string text);
     void display();
     bool click();
 };

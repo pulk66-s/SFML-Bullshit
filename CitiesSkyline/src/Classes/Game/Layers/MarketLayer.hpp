@@ -6,9 +6,10 @@
 #include "Engine/Graphics/Sprite.hpp"
 #include "Engine/Graphics/Rectangle.hpp"
 #include "Market/RoadItem.hpp"
+#include "Engine/System/Window.hpp"
+#include "Game/System/User.hpp"
 
 #include <memory>
-#include "Engine/System/Window.hpp"
 
 class Layers::Market : public Layers::ALayer {
     private:
@@ -18,7 +19,7 @@ class Layers::Market : public Layers::ALayer {
     Layers::LMarket::Road roadIcon;
 
     public:
-    Market(std::shared_ptr<Engine::System::Window> win);
+    Market(std::shared_ptr<Engine::System::Window> win, std::shared_ptr<System::User> user);
     ~Market();
     void display();
     void update();
