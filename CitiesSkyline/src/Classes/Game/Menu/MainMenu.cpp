@@ -2,10 +2,10 @@
 
 #define NAMESPACE Menus::MainMenu
 
-NAMESPACE::MainMenu(std::shared_ptr<Engine::System::Window> win, std::shared_ptr<System::User> user)
-: AMenu(win, user),
-title(win, "Cities Skyline", 450, 10),
-play(win, "Play", 500, 400) {
+NAMESPACE::MainMenu(std::shared_ptr<System::globalInfos_t> infos)
+: AMenu(infos),
+title(infos->win, "Cities Skyline", 450, 10),
+play(infos->win, "Play", 500, 400) {
 
 }
 

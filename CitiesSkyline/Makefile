@@ -12,6 +12,7 @@ SRC			= src/main.cpp \
 			src/Classes/Game/Layers/Market/RoadItem.cpp \
 			src/Classes/Game/Layers/UserLayer.cpp \
 			src/Classes/Game/System/User.cpp \
+			src/Classes/Game/System/Map.cpp \
 			src/Classes/Engine/System/Window.cpp \
 			src/Classes/Engine/Graphics/Text.cpp \
 			src/Classes/Engine/Graphics/Rectangle.cpp \

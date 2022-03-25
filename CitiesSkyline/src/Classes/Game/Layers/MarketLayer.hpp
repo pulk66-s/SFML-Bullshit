@@ -10,16 +10,19 @@
 #include "Game/System/User.hpp"
 
 #include <memory>
+#include <unordered_map>
+
+#define ITEMS std::unordered_map<std::string, std::shared_ptr<Layers::LMarket::AItem>>
 
 class Layers::Market : public Layers::ALayer {
     private:
     bool isActive = false;
     Engine::Graphics::Sprite marketButton;
     Engine::Graphics::Rectangle background;
-    Layers::LMarket::Road roadIcon;
+    ITEMS items;
 
     public:
-    Market(std::shared_ptr<Engine::System::Window> win, std::shared_ptr<System::User> user);
+    Market(std::shared_ptr<System::globalInfos_t> infos);
     ~Market();
     void display();
     void update();

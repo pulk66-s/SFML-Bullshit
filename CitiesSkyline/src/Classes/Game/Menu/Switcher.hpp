@@ -1,6 +1,7 @@
 #ifndef __MENU_SWITCHER_HPP__
 #define __MENU_SWITCHER_HPP__
 
+#include "SystemNamespace.hpp"
 #include "MenuNamespace.hpp"
 #include "IMenu.hpp"
 #include "Engine/System/Window.hpp"
@@ -14,14 +15,13 @@
 
 class Menus::Switcher {
     private:
+    std::shared_ptr<System::globalInfos_t> infos;
     std::unique_ptr<IMenu> menu;
-    std::shared_ptr<Engine::System::Window> win;
-    std::shared_ptr<System::User> user;
     Menus::MenuName name = Menus::MAIN_MENU;
     std::unique_ptr<Menus::Factory> menuFactory;
 
     public:
-    Switcher(std::shared_ptr<Engine::System::Window> win, std::shared_ptr<System::User> user);
+    Switcher(std::shared_ptr<System::globalInfos_t> infos);
     void init();
     void update();
     void display();

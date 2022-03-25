@@ -13,7 +13,7 @@ class Menus::MainMenu : public Menus::AMenu {
     Engine::Graphics::Text play;
 
     public:
-    MainMenu(std::shared_ptr<Engine::System::Window> win, std::shared_ptr<System::User> user);
+    MainMenu(std::shared_ptr<System::globalInfos_t> infos);
     void display();
     Menus::MenuAction update();
 };

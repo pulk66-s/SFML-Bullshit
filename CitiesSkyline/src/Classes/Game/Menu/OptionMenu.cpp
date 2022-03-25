@@ -2,14 +2,14 @@
 
 #define NAMESPACE Menus::OptionMenu
 
-NAMESPACE::OptionMenu(std::shared_ptr<Engine::System::Window> win, std::shared_ptr<System::User> user)
-: AMenu(win, user),
-backToMenu(win, "Quit", 500, 400, sf::Color::White) {
+NAMESPACE::OptionMenu(std::shared_ptr<System::globalInfos_t> infos)
+: AMenu(infos),
+backToMenu(infos->win, "Quit", 500, 400, sf::Color::White) {
 
 }
 
 void NAMESPACE::display() {
-    this->win->setBackgroundColor(sf::Color::Black);
+    this->infos->win->setBackgroundColor(sf::Color::Black);
     this->backToMenu.display();
 }
 

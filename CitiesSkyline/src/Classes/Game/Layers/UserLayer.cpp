@@ -2,11 +2,10 @@
 
 #define NAMESPACE Layers::User
 
-NAMESPACE::User(std::shared_ptr<Engine::System::Window> win, std::shared_ptr<System::User> user)
-: ALayer(win, user),
-userMoney(win, "0$", 200, 10) {
-    this->win = win;
-    this->user = user;
+NAMESPACE::User(std::shared_ptr<System::globalInfos_t> infos)
+: ALayer(infos),
+userMoney(infos->win, "0$", 200, 10) {
+    this->infos = infos;
 }
 
 NAMESPACE::~User() {
@@ -18,5 +17,5 @@ void NAMESPACE::display() {
 }
 
 void NAMESPACE::update() {
-    this->userMoney.setText(std::to_string(this->user->getMoney()) + "$");
+    this->userMoney.setText(std::to_string(this->infos->user->getMoney()) + "$");
 }

@@ -20,7 +20,7 @@ class Menus::GameMenu : public Menus::AMenu {
     LAYERS layers;
 
     public:
-    GameMenu(std::shared_ptr<Engine::System::Window> win, std::shared_ptr<System::User> user);
+    GameMenu(std::shared_ptr<System::globalInfos_t> infos);
     ~GameMenu();
     void display();
     void init();

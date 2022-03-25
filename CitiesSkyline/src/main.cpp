@@ -6,7 +6,12 @@ int main() {
         "Cities Skyline"
     );
     std::shared_ptr<System::User> user = std::make_shared<System::User>();
-    Menus::Switcher menuSwitcher(win, user);
+    std::shared_ptr<System::Map> map = std::make_shared<System::Map>(win);
+    std::shared_ptr<System::globalInfos_t> Ginfos = std::make_shared<System::globalInfos_t>();
+    Ginfos->win = win;
+    Ginfos->user = user;
+    Ginfos->map = map;
+    Menus::Switcher menuSwitcher(Ginfos);
 
     menuSwitcher.init();
     while (win->isOpen()) {

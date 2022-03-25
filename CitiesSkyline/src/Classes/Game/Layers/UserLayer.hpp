@@ -11,12 +11,11 @@
 
 class Layers::User : public Layers::ALayer {
     private:
-    std::shared_ptr<Engine::System::Window> win;
-    std::shared_ptr<System::User> user;
     Engine::Graphics::Text userMoney;
+    std::shared_ptr<System::globalInfos_t> infos;
 
     public:
-    User(std::shared_ptr<Engine::System::Window> win, std::shared_ptr<System::User> user);
+    User(std::shared_ptr<System::globalInfos_t> infos);
     ~User();
     void display();
     void update();

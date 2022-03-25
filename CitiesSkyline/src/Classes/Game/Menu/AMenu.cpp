@@ -2,9 +2,8 @@
 
 #define NAMESPACE Menus::AMenu
 
-NAMESPACE::AMenu(std::shared_ptr<Engine::System::Window> win, std::shared_ptr<System::User> user) {
-    this->win = win;
-    this->user = user;
+NAMESPACE::AMenu(std::shared_ptr<System::globalInfos_t> infos) {
+    this->infos = infos;
 }
 
 void NAMESPACE::display() {
@@ -16,5 +15,5 @@ Menus::MenuAction NAMESPACE::update() {
 }
 
 void NAMESPACE::init() {
-    this->win->setBackgroundColor(sf::Color::White);
+    this->infos->win->setBackgroundColor(sf::Color::White);
 }

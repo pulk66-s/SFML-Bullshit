@@ -10,11 +10,10 @@
 
 class Menus::AMenu : public IMenu {
     protected:
-    std::shared_ptr<Engine::System::Window> win;
-    std::shared_ptr<System::User> user;
+    std::shared_ptr<System::globalInfos_t> infos;
 
     public:
-    AMenu(std::shared_ptr<Engine::System::Window> win, std::shared_ptr<System::User> user);
+    AMenu(std::shared_ptr<System::globalInfos_t> infos);
     virtual ~AMenu() = default;
     void display();
     Menus::MenuAction update();

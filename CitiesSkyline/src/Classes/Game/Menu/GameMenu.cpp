@@ -2,12 +2,12 @@
 
 #define NAMESPACE Menus::GameMenu
 
-NAMESPACE::GameMenu(std::shared_ptr<Engine::System::Window> win, std::shared_ptr<System::User> user)
-: AMenu(win, user),
-optionButton(win, "assets/img/optionButton.png") {
+NAMESPACE::GameMenu(std::shared_ptr<System::globalInfos_t> infos)
+: AMenu(infos),
+optionButton(infos->win, "assets/img/optionButton.png") {
     this->layers = {
-        {"market", std::make_shared<Layers::Market>(win, user)},
-        {"userLayer", std::make_shared<Layers::User>(win, user)}
+        {"market", std::make_shared<Layers::Market>(infos)},
+        {"userLayer", std::make_shared<Layers::User>(infos)}
     };
 }
 
@@ -16,7 +16,7 @@ NAMESPACE::~GameMenu() {
 }
 
 void NAMESPACE::init() {
-    this->win->setBackgroundColor(sf::Color::Green);
+    this->infos->win->setBackgroundColor(sf::Color::Green);
 }
 
 void NAMESPACE::display() {

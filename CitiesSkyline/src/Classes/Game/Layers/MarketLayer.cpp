@@ -2,12 +2,13 @@
 
 #define NAMESPACE Layers::Market
 
-NAMESPACE::Market(std::shared_ptr<Engine::System::Window> win, std::shared_ptr<System::User> user)
-: ALayer(win, user),
-marketButton(win, "assets/img/icons/market_icon.png", 1040, 740),
-background(win, 0, 700, 1200, 900, sf::Color::White),
-roadIcon(win) {
-
+NAMESPACE::Market(std::shared_ptr<System::globalInfos_t> infos)
+: ALayer(infos),
+marketButton(infos->win, "assets/img/icons/market_icon.png", 1040, 740),
+background(infos->win, 0, 700, 1200, 900, sf::Color::White) {
+    this->items = {
+        {"road", std::make_shared<Layers::LMarket::Road>(infos)}
+    };
 }
 
 NAMESPACE::~Market() {
@@ -23,6 +24,9 @@ void NAMESPACE::update() {
         if (this->background.notClick()) {
             this->isActive = false;
         }
+        for (auto item : this->items) {
+            item.second->update();
+        }
     }
 }
 
@@ -31,6 +35,8 @@ void NAMESPACE::display() {
         this->marketButton.display();
     } else {
         this->background.display();
-        this->roadIcon.display();
+        for (auto item : this->items) {
+            item.second->display();
+        }
     }
 }

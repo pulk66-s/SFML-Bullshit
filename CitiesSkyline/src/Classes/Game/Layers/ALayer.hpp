@@ -10,11 +10,10 @@
 
 class Layers::ALayer : public ILayer {
     protected:
-    std::shared_ptr<Engine::System::Window> win;
-    std::shared_ptr<System::User> user;
+    std::shared_ptr<System::globalInfos_t> infos;
 
     public:
-    ALayer(std::shared_ptr<Engine::System::Window> win, std::shared_ptr<System::User> user);
+    ALayer(std::shared_ptr<System::globalInfos_t> infos);
     virtual ~ALayer() = default;
     virtual void display() = 0;
     virtual void update() = 0;
